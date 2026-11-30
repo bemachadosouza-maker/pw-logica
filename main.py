@@ -1,18 +1,14 @@
-numeros = []
+idade = int(input("Qual a sua idade: "))
+altura = float(input("Qual a sua altura: "))
 
-for contador in range(10):
-    numero = int(input(f"Digite o {contador + 1}ª número: "))
-    numeros.append(numero)
-pares = []
-impares = []
+if idade < 4:
+    print("Entrada gratuita! precisa de acompanhamento!")
+elif idade <= 12 and altura >= 1.20:
+    print("Meia-entrada infantil. Pode ir em todos os brinquedos!")
+elif idade <= 12 and altura >= 1.20:
+    print("Meia-entrada infantil. Apenas brinquedos para crianças!")
+elif idade >= 13 and idade <= 64:
+    print("Entrada inteira! ")
 
-for numero in numeros:
-    if numero % 2 == 0:
-        pares.append(numero)
-    else:
-        impares.append(numero)
-print("\nLista original", numeros)
-print("\nNumeros pares", pares)
-print("\nNumeros impares", impares)
-print("\nQuantidade de pares", len(pares))
-print("\nQuantidade de impares", len(impares))
+else:
+    print("Entrada gratuita para idosos (65+)!")
