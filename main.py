@@ -1,26 +1,25 @@
-produtos = []
-precos = []
+import random
+
+senha = random.randint(1,20)
+tentativas = 0
+
+print("Pensei num número de 1 a 20, tente adivinhar!")
 
 while True:
-    produtos = input("\nNome do produto (ou 'sair'): ")
+    palpite = int(input("\nSeu palpite: "))
+    tentativas += 1
 
-    if produtos.lower() == "sair":
+    if palpite == sehna:
+        print(F"Acertou em {tentativas} Tentativas!")
         break
-
-    precos = float(input(f"Preço de {produtos}: R$ "))
-    produtos.append(produtos)
-    precos.append(precos)
-    print(f"'{produtos}'Adicionado!")
-
-print("\n===== LISTA DE COMPRAS =====")
-
-if len(produtos) == 0:
-    print("Lista vazia!")
+    elif palpite < senha:
+        print("Muito baixo! Tenta um número maior!")
+    else:
+        print("Muito alto! Tente um número menor!")
+    
+if tentativas <= 3:
+    print("Excelnte, Você e muito bom")
+elif tentativas <= 6:
+    print("Nada mal!")
 else:
-    total = 0
-    for i in range(len(produtos)):
-        print(f"{i + 1}. {produtos[i]} - R${precos[i]:.2f}")
-        total += precos[i]
-
-    print(f"\nTotal: R$ {total:.2f}")
-    print(f"Quantidade de itens: {len[produtos]}")
+    print("Foi dificil hein!")
