@@ -1,33 +1,21 @@
-def adicionar_produto(estoque, nome, preco, quantidade):
-    estoque[nome] = {"preco": preco, "quantidade": quantidade}
+agenda = {}
 
+agenda["Ana"]       = "51 99999-1111"
+agenda["Bruno"]     = "51 98888-2222"
+agenda["Carla"]     = "51 98777-3333"
 
-def vender(estoque, nome, qtd):
-    if nome not in estoque:
-        print(f"{nome} não existe no estoque!")
-        return False
+print("Telefone de ana: ", agenda["Ana"])
+print("Telefone de Diego", agenda.get("Diego", "Naão encontrado"))
 
-    if estoque[nome]["quantidade"] < qtd:
-        print(f"Estoque insuficiente de {nome}")
-        return False
+agenda["Bruno"] = "51 98888-2222"
 
-    estoque[nome]["quantidade"] -= qtd
-    print(f"{qtd} unidade(s) de {nome} vendida(s)!")
-    return True
+del agenda["Carla"]
 
+print("\n==== AGENDA ====")
+for nome, telefone in agenda.items():
+    print(f"{nome}: {telefone}")
 
-def listar(estoque):
-    for nome, dados in estoque.items():
-        print(f"{nome}: R$ {dados['preco']:.2f} | Qtd: {dados['quantidade']}")
+print(f"\nTotal de contatos: {len(agenda)}")
 
-
-loja = {}
-
-adicionar_produto(loja, "Mouse", 50.0, 4)
-adicionar_produto(loja, "Teclado", 150.0, 3)
-
-vender(loja, "Mouse", 4)
-vender(loja, "Teclado", 5)
-vender(loja, "Monitor", 1)
-
-listar(loja)
+if "Ana" in agenda:
+    print("Ana está na agenda.")
