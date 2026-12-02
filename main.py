@@ -1,8 +1,8 @@
-def aumento(sal1):
-    return sal1 * 0.15
+print("=== CONVERSOR DE TEMPERATURA ===")
 
-
-
-sal1 = float(input("Qual seu salário R$: "))
-
-print(f"Seu novo salário com 15% de aumento é R$ {aumento(sal1) + (sal1):.2f}")
+celsius = float(input("Temperatura em celsius: "))
+fahrenheit = float(input("Temperatura em fahrenheit: "))
+fahrenheit = (celsius * 9/5) + 32
+print(f"{celsius}°C = {fahrenheit:.1f} °F")
+Celsius = (celsius * 1.8) + 32
+print(f"{fahrenheit}F° = {Celsius}°C")
