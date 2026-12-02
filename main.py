@@ -1,8 +1,10 @@
-print("=== CONVERSOR DE TEMPERATURA ===")
+from decimal import Decimal
 
-celsius = float(input("Temperatura em celsius: "))
-fahrenheit = float(input("Temperatura em fahrenheit: "))
-fahrenheit = (celsius * 9/5) + 32
-print(f"{celsius}°C = {fahrenheit:.1f} °F")
-Celsius = (celsius * 1.8) + 32
-print(f"{fahrenheit}F° = {Celsius}°C")
+horas = Decimal(input("Horas trabalhadas por semana: ").replace(",","."))
+valor = Decimal(input("Valor por hora (R$): ").replace(",","."))
+
+salario_semanal = horas * valor
+salario_mensal = salario_semanal * 4
+
+print(f"Salario semanal: R$ {salario_semanal:.2f}".replace(",","."))
+print(f"Salario mensal: R$ {salario_mensal:2f}".replace(",","."))
