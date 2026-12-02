@@ -1,11 +1,14 @@
+def dobro(numero):
+    return numero * 2
+
+def triplo(numero):
+    return numero * 3
+
+def metade(numero):
+    return numero / 2
+
 numero = float(input("Digite um número: "))
 
-dobro = numero * numero
-
-triplo = numero * 3
-
-metade = numero / 2
-
-print("Esse e o dobro do numero", dobro)
-print("Essa é o triplo do número", triplo)
-print("Esse é a metade do número", metade)
+print("Esse e o dobro do numero", {dobro(numero)})
+print("Essa é o triplo do número", {triplo(numero)})
+print("Esse é a metade do número", {metade(numero)})
