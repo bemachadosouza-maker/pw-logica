@@ -1,37 +1,12 @@
+num1 = float(input("Qual o primeiro numero: "))
+num2 = float(input("Qual o segundo numero: "))
 
-def somar(a, b):
-    return a + b
+soma = {num1 + num2}
+subtração = {num1 - num2}
+multiplicação = {num1 * num2}
+Divisão = {num1 / num2}
 
-def subtrair(a, b):
-    return a - b
-
-def multiplicar(a, b):
-    return a * b
-
-def dividir(a, b):
-    if b == 0:
-        return None
-    return a / b
-
-print("==== CALCULADORA ====")
-print("1 - Somar")
-print("2 - Subtrair")
-print("3 - Multiplicar")
-print("4 - Dividir")
-
-opcao = input("Escolha a operação: ")
-
-a = float(input("Digite um número: "))
-b = float(input("Digite o segundo número: "))
-
-if opcao == "1":
-    print(f"Resultado: {somar(a, b)}")
-
-elif opcao == "2":
-    print(f"Resultado: {subtrair(a, b)}")
-
-elif opcao == "3":
-    print(f"Resultado: {multiplicar(a, b)}")
-
-elif opcao == "4":
-    resultado = dividir(a, b)
+print("O resultado da soma é:", soma)
+print("O resultado da subtração é", subtração)
+print("O resultado da multiplicação é", multiplicação)
+print("O resultado da divisão é", Divisão)
