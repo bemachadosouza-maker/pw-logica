@@ -1,19 +1,6 @@
-produto1 = input("Primeiro produto: ")
-produto2 = input("Segundo produto: ")
-produto3 = input("Terceiro produto: ")
+sal1 = float(input("Qual seu salário R$: "))
 
-produto4 = float(input("Valor do produto1: "))
-produto5 = float(input("Valor do produto2: "))
-produto6 = float(input("Valor do produto3: "))
+salario = sal1 * 0.15
+salario2 = sal1 + salario
 
-quantidade7 = int(input("Quantidade do produto1:"))
-quantidade8 = int(input("Quantidade do produto2:"))
-quantidade9 = int(input("Quantidade do produto3:"))
-
-total1 = produto4 * quantidade7
-total2 = produto5 * quantidade8
-total3 = produto6 * quantidade9
-
-total = total1 + total2 + total3
-
-print("O valor total do produto é", {total})
+print(f"Seu novo salário com 15% de aumento é R$ {salario2:.2f}")
