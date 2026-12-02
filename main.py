@@ -1,12 +1,11 @@
-num1 = float(input("Qual o primeiro numero: "))
-num2 = float(input("Qual o segundo numero: "))
+numero = float(input("Digite um número: "))
 
-soma = {num1 + num2}
-subtração = {num1 - num2}
-multiplicação = {num1 * num2}
-Divisão = {num1 / num2}
+dobro = numero * numero
 
-print("O resultado da soma é:", soma)
-print("O resultado da subtração é", subtração)
-print("O resultado da multiplicação é", multiplicação)
-print("O resultado da divisão é", Divisão)
+triplo = numero * 3
+
+metade = numero / 2
+
+print("Esse e o dobro do numero", dobro)
+print("Essa é o triplo do número", triplo)
+print("Esse é a metade do número", metade)
